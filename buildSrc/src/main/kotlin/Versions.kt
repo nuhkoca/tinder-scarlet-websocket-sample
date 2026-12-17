@@ -1,6 +1,6 @@
 object Versions {
     // Kotlin
-    const val core_ktx = "1.19.1"
+    const val core_ktx = "1.20.0"
 
     // Gradle plugins
     const val gradle_plugin = "9.5.3"
